@@ -1,8 +1,9 @@
 # kire
 
-offensive security · web pentesting · appsec
+offensive security · pentesting · red team
 
 ```
-currently: pacific sec training program
-focus: web app exploitation, recon, vuln analysis
+currently: htb academy (penetration tester path) & portswigger
+focus: active directory, web exploitation, pivoting & privesc
+background: software engineering @ ifpb · pacific sec alumni
 ```
